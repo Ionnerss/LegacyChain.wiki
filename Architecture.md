@@ -2,7 +2,7 @@
 
 ## Architecture
 
-<img width="4832" height="584" alt="image" src="https://github.com/user-attachments/assets/1e17ac64-a890-4837-86ac-f93335fd36b8" />
+<img width="900" alt="LegacyChain system architecture" src="https://github.com/user-attachments/assets/1e17ac64-a890-4837-86ac-f93335fd36b8" />
 
 At a high level, the transaction lifecycle is:
 
@@ -55,7 +55,7 @@ Validated Blockchain
 
 The important design principle is that deserialization does **not** bypass ledger rules. Restored blocks are reconstructed, the confirmed chain is validated, and restored pending transactions are passed back through normal mempool submission rules.
 
-<img width="3104" height="824" alt="image" src="https://github.com/user-attachments/assets/1ca70ece-b10d-4b69-92ea-7f8a9bd2e278" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/1ca70ece-b10d-4b69-92ea-7f8a9bd2e278" />
 
 ---
 
