@@ -2,6 +2,14 @@
 
 ## Architecture
 
+## System Overview
+
+LegacyChain is a modular, account-based blockchain implemented in Java. Its architecture separates core ledger operations, wallet management, cryptographic utilities, Merkle tree operations, and persistence into distinct packages.
+
+The system is accessed through its Java domain APIs, with transaction submission, mining, ledger validation, and state restoration coordinated through dedicated components.
+
+The following diagram provides a high-level overview of the system before examining its individual components and their relationships.
+
 ## Component Architecture
 
 The following diagram illustrates LegacyChain's production components and their relationships, separating runtime blockchain operations from persistence responsibilities.
@@ -94,6 +102,12 @@ classDef mapping fill:#ecfeff,stroke:#0891b2,color:#164e63
 classDef snapshot fill:#f0fdf4,stroke:#16a34a,color:#14532d
 classDef storage fill:#fff1f2,stroke:#e11d48,color:#881337
 ```
+
+## System-Level Architecture
+
+While the component architecture above illustrates individual Java classes and their dependencies, the following diagram presents LegacyChain from a broader system perspective.
+
+It provides a complementary view of how the major architectural components interact, emphasizing the separation of responsibilities rather than individual class-level dependencies.
 
 <img width="900" alt="LegacyChain system architecture" src="https://github.com/user-attachments/assets/1e17ac64-a890-4837-86ac-f93335fd36b8" />
 
